@@ -5,7 +5,7 @@ export const careerData: CareerData = {
   subtitle: "5+ years spanning high-acuity US Healthcare RCM, denial mitigation, and international operations.",
   roles: [
     {
-      period: "May 2026 – Present · 6 mos",
+      period: "May 2026 – Present · Active",
       role: "Senior Process Associate",
       company: "RCM Workshop",
       location: "Kolkata, WB (On-site)",
